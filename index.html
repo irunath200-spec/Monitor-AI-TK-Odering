@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="th"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OFR4QSaW61gSbdGgxiMuUENBj1h35oNeUD26f8P1PYM=' 'sha256-Gj3RBU3Alls4CPUI0UItadJvcJc9KYCicUfD2Wmn7aI=' 'sha256-1UsBr36+T6qatCND8CAXq7BNSq7SGiInH4L+p6MEiLY=' 'sha256-sdxnAoErgfJpH65zFYzgjg34ermYx6hegqS4lYDP0rw=' 'sha256-n51MIc0zvwmqeNpcZyrYbIAXVHaHxrwFftDhH6av/74=' 'sha256-c6mx5JZzeEjD2u3SE0XF9V/VEQL5ly51aWa76fE5mhU=' 'sha256-pDeXfk0/5ImoYcFRSquQ5j+WClP2X9nvhjE8uayvJ9o=' 'sha256-pHBmvupOeRxhQ87sg7aCvEo6Hf4npR4qKrHZvc/hXMI='; style-src 'self' 'unsafe-inline'; img-src data: blob:; connect-src https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-OFR4QSaW61gSbdGgxiMuUENBj1h35oNeUD26f8P1PYM=' 'sha256-Gj3RBU3Alls4CPUI0UItadJvcJc9KYCicUfD2Wmn7aI=' 'sha256-1UsBr36+T6qatCND8CAXq7BNSq7SGiInH4L+p6MEiLY=' 'sha256-sdxnAoErgfJpH65zFYzgjg34ermYx6hegqS4lYDP0rw=' 'sha256-n51MIc0zvwmqeNpcZyrYbIAXVHaHxrwFftDhH6av/74=' 'sha256-c6mx5JZzeEjD2u3SE0XF9V/VEQL5ly51aWa76fE5mhU=' 'sha256-pDeXfk0/5ImoYcFRSquQ5j+WClP2X9nvhjE8uayvJ9o=' 'sha256-DfSYz3aak5YGvtXE2mr+DLZuXOGXX5KMSHuBiZXbHAs='; style-src 'self' 'unsafe-inline'; img-src data: blob:; connect-src https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
 <!-- ตั้งค่าการเชื่อมต่อ Supabase ไว้ใน content ของสองบรรทัดนี้แล้ว
 ห้ามใช้ service_role หรือ sb_secret_ key; โปรเจกต์ SLA เดิมได้เพิ่มตาราง Monitor แล้ว
 ไฟล์นี้รวม CSS และ JavaScript แล้ว ใช้แทน index.html เดิมบน GitHub Pages ได้ -->
@@ -230,6 +230,8 @@ body.pma-modal-open{overflow:hidden}
 .sm-export-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sm-export-buttons #export-ppt{color:#a64b21;border-color:#e5c9b7}.sm-export-buttons #export-ppt:not(:disabled):hover{background:#fff4ed}@media(max-width:580px){.sm-export-buttons{gap:6px}.sm-export-buttons .btn{padding:7px 10px;font-size:12px}}
 </style><style>.sm-register-legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;width:100%;padding:0;margin-bottom:14px}.sm-guide-trigger{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:7px 13px;border:1px solid #07507b;border-radius:11px;background:#07507b;color:#fff;font:inherit;text-align:left;cursor:pointer;box-shadow:0 3px 9px #07507b26;transition:background .15s}.sm-guide-trigger:hover{background:#0b6596}.sm-guide-trigger:focus-visible{outline:3px solid #f6b34e;outline-offset:3px}.sm-guide-book{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:7px;background:#eaf4ff}.sm-guide-book svg{width:32px;height:32px}.sm-guide-copy strong{font-size:14px;font-weight:700;line-height:1.5;white-space:nowrap}@media(max-width:580px){.sm-register-legend{gap:9px}.sm-guide-trigger{padding:7px 10px;gap:7px}.sm-guide-copy strong{font-size:13px}}.sm-register-check{padding:17px 0;border-bottom:1px solid var(--line)}.sm-register-check legend{padding-top:12px}.sm-register-evidence{margin-top:13px;padding:14px;background:#f7faf9;border:1px solid #d9e9e2;border-radius:12px;display:grid;gap:12px}.sm-register-evidence .field{margin:0}.sm-register-i-heading{font-size:17px;margin:22px 0 12px;color:var(--teal)}.sm-register-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}.sm-register-stat{padding:15px 12px;background:#f4f8fa;border:1px solid var(--line);border-radius:11px;display:grid;gap:8px}.sm-register-stat>span{font-size:12px;color:var(--muted);font-weight:650}.sm-register-stat>strong{font-size:30px;color:var(--teal);line-height:1.1}.sm-register-stat>small{font-size:11px;color:var(--muted)}.sm-register-pma-chart{display:grid;gap:16px;margin:18px 0}.sm-register-pma-item{padding:15px;border:1px solid var(--line);border-radius:12px}.sm-register-pma-item>strong{font-size:13px}.sm-register-pma-item .sm-hbars{margin:12px 0 0;gap:10px}.sm-register-auto-summary{border-left:4px solid var(--teal);background:var(--mint);padding:14px;font-size:14px;border-radius:5px}.sm-register-guide{max-width:1100px;padding:0;border:0}.sm-guide-header{background:#07507b;color:white;display:flex;justify-content:space-between;align-items:start;gap:18px;padding:23px}.sm-guide-header h2{font-size:27px}.sm-guide-header p{font-size:13px;color:#d9ecf7;margin:0 0 6px}.sm-guide-header .btn{white-space:nowrap}.sm-guide-content{padding:20px}.sm-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.sm-guide-step{padding:16px;background:#f7fbff;border:1px solid #94b9d8;border-radius:14px;min-width:0}.sm-guide-step h3{font-size:16px;margin:0 0 14px;display:flex;align-items:center;gap:8px;color:#153c59}.sm-guide-step h3>span{display:grid;place-items:center;background:#07507b;color:white;border-radius:50%;width:29px;height:29px;flex-shrink:0}.sm-guide-path{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:9px 0 18px}.sm-guide-path b{background:white;border:1px solid #b9cddd;border-radius:8px;padding:9px;font-size:12px}.sm-guide-path>span{color:#d77727}.sm-guide-menu{border:1px solid #a7c4d9;border-radius:9px;overflow:hidden;background:white}.sm-guide-menu>strong{display:block;background:#1f5d90;color:#fff;padding:10px}.sm-guide-menu p{padding:8px 10px;font-size:13px;margin:0}.sm-guide-highlight{border:2px solid #db8b28;border-radius:8px;background:#fff4d4;padding:12px;font-weight:700;font-size:14px}.sm-guide-report{background:#fff;border:2px solid #8aaecb;border-radius:9px;padding:26px 14px;text-align:center;font-size:15px;color:#07507b}.sm-guide-report strong{display:block;color:#a82b39;margin-top:8px}.sm-guide-wide{grid-column:1/-1}.sm-guide-wide p,.sm-guide-wide li{font-size:14px;line-height:1.7}.sm-guide-wide p{margin-top:10px}.sm-guide-wide ol{padding-left:22px;margin-bottom:0}.sm-guide-notes{background:#fff8e2;border:1px solid #e1c578;border-radius:12px;padding:16px 20px;margin-top:14px}.sm-guide-notes h3{color:#9f4c12;font-size:18px}.sm-guide-notes ul{padding-left:21px;margin-bottom:0;font-size:14px;line-height:1.8}@media(max-width:850px){.sm-register-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.sm-guide-grid{grid-template-columns:1fr}.sm-guide-wide{grid-column:auto}}@media(max-width:580px){.sm-register-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sm-register-stat{padding:12px 10px}.sm-guide-header{padding:17px;flex-wrap:wrap}.sm-guide-header h2{font-size:22px}.sm-guide-content{padding:12px}.sm-register-evidence{padding:11px}}
 .sm-guide-svg-defs{position:absolute;width:0;height:0;overflow:hidden}.sg-app-route{display:flex;align-items:flex-start;justify-content:flex-start;gap:8px;margin:12px 0 20px}.sg-app-route figure{margin:0;display:grid;justify-items:center;gap:7px;flex:0 1 72px;min-width:0;text-align:center}.sg-app-icon{display:grid;place-items:center;width:58px;height:58px;border-radius:14px;box-shadow:0 3px 8px #14384e15}.sg-app-icon svg{width:48px;height:48px}.sg-app-icon.blue{background:linear-gradient(135deg,#0a9cda,#064781)}.sg-app-icon.mint{background:#e0f3e9;border:1px solid #b6dbcb}.sg-app-icon.sky{background:#e7f4ff;border:1px solid #b7d1e6}.sg-app-icon.slate{background:#3e5363}.sg-app-route figcaption{font-size:11px;font-weight:750;color:#203e54;line-height:1.3}.sg-route-arrow{font-size:24px;color:#d77d2f;padding-top:10px;font-weight:800;flex:0 0 17px}.sg-menu-icon{width:23px;height:23px;vertical-align:middle;color:#226b97;fill:none;stroke:currentColor;stroke-width:3}.sm-guide-menu p{display:flex;align-items:center;gap:8px;min-height:46px}.sg-click-tag{margin-left:auto;font-size:10px;white-space:nowrap;color:#a25d18}.sg-shelf-art{display:block;width:100%;max-width:210px;height:130px;margin:0 auto 13px}.sm-guide-report{padding:14px 12px}.sg-report-action{display:block;margin:14px auto 0;padding:9px 10px;border-radius:8px;background:#e6f4f7;font-size:12px;font-weight:700}.sg-report-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(100px,1.4fr);gap:6px;margin-bottom:12px}.sg-report-tabs>span,.sg-report-tabs>strong{padding:11px 6px;border:1px solid #d6e2ea;background:#fff;border-radius:7px;text-align:center;font-size:12px}.sg-report-tabs>strong{border:2px solid #e29a35;background:#fff2c9;color:#8c5014}.sg-report-tabs small{font-size:10px}.sg-illustration-caption{font-size:11px;color:#697f8c;margin-top:12px}@media(max-width:580px){.sg-app-route{gap:7px;justify-content:space-between}.sg-app-route figure{flex-basis:72px}.sg-app-icon{width:58px;height:58px}.sg-app-route figcaption{font-size:11px}.sg-report-tabs{gap:4px;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(85px,1.4fr)}.sg-report-tabs>span,.sg-report-tabs>strong{padding:9px 3px;font-size:11px}.sg-click-tag{font-size:10px}}
+</style><style>#sm-backups{border-color:#a8c9df;background:#f4f9fd}#sm-backups>h3{margin-bottom:8px;font-size:18px}#sm-backups>.hint{margin-bottom:14px}.sm-backup-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-top:1px solid #d5e4ed}.sm-backup-row>div:first-child{min-width:0;overflow-wrap:anywhere}.sm-backup-row strong{font-size:14px}.sm-backup-row .hint{margin:5px 0 0;font-size:13px}.sm-backup-actions{display:flex;flex-wrap:wrap;gap:8px;flex-shrink:0}#sm-autosave-status{display:block;font-size:12px;line-height:1.6;color:#176552}#sm-autosave-status.error{color:#a12635;font-weight:700}.sm-save-messages{min-width:0;display:grid;gap:4px}@media(max-width:580px){.sm-backup-row{align-items:flex-start;flex-direction:column;gap:10px}.sm-backup-actions{width:100%}.sm-backup-actions .btn{flex:1}#sm-autosave-status{font-size:11px}}
+</style><style>.sm-track-toolbar{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:18px 0}.sm-track-toolbar>.field{width:280px;max-width:100%;margin:0!important}.sm-track-toolbar>p{margin:0 0 10px}.sm-tracking-list{display:grid;gap:12px}.sm-tracking-store{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fff}.sm-tracking-store>summary,.sm-tracking-problem>summary{display:flex;align-items:center;gap:14px;list-style:none;cursor:pointer;padding:18px}.sm-tracking-store>summary::-webkit-details-marker,.sm-tracking-problem>summary::-webkit-details-marker{display:none}.sm-tracking-store>summary:hover,.sm-tracking-problem>summary:hover{background:#f5faf8}.sm-tracking-store>summary:focus-visible,.sm-tracking-problem>summary:focus-visible{outline:3px solid #168cab;outline-offset:-3px}.sm-track-store-title,.sm-track-issue-title{display:grid;gap:5px;min-width:0;flex:1;overflow-wrap:anywhere}.sm-track-store-title>strong{font-size:17px}.sm-track-store-title>.hint,.sm-track-issue-title>.hint{font-size:13px;margin:0}.sm-track-count{font-size:14px;font-weight:750;white-space:nowrap;color:var(--teal)}.sm-track-chevron{font-size:25px;color:#718694;transition:transform .15s;flex:0 0 auto}.sm-tracking-store[open]>summary>.sm-track-chevron,.sm-tracking-problem[open]>summary>.sm-track-chevron{transform:rotate(90deg)}.sm-track-overview{display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}.sm-track-badge{display:inline-block;white-space:nowrap;font-size:12px;font-weight:650;padding:4px 8px;border-radius:6px;background:#eef2f5;color:#506575}.sm-track-badge.working{background:#fff1db;color:#895610}.sm-track-badge.done{background:#e1f4ed;color:#17634b}.sm-track-items{border-top:1px solid var(--line);padding:0 18px}.sm-tracking-problem+.sm-tracking-problem{border-top:1px solid var(--line)}.sm-tracking-problem>summary{padding:15px 0}.sm-track-issue-title>strong{font-size:14px;line-height:1.55}.sm-track-body{padding:0 0 18px}.sm-track-reason{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f8fa;border-radius:9px;padding:13px;margin:0 0 16px;font-size:14px;line-height:1.65}.sm-track-editor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px}.sm-track-editor>.field{margin:0!important}.sm-track-note{grid-column:1/-1}.sm-track-note textarea{min-height:90px}.sm-track-body>.btn{margin:0}@media(max-width:700px){.sm-track-editor{grid-template-columns:1fr}.sm-track-toolbar{align-items:start;flex-direction:column;gap:8px}.sm-track-toolbar>p{margin:0}.sm-track-toolbar>.field{width:100%}.sm-tracking-store>summary{padding:14px;gap:8px}.sm-track-store-title>strong{font-size:15px}.sm-track-count{font-size:12px}.sm-track-items{padding:0 14px}.sm-tracking-problem>summary{flex-wrap:wrap;gap:8px}.sm-track-issue-title{flex-basis:calc(100% - 30px)}.sm-tracking-problem>summary>.sm-track-badge{order:3;margin-top:-2px}.sm-track-badge{font-size:11px}}
 </style></head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
@@ -283,7 +285,7 @@ body.pma-modal-open{overflow:hidden}
       </div>
       <div id="notice" class="notice" role="alert" hidden=""></div>
 
-      <section class="card sm-scope"><label class="field"><span class="field-label">โครงการสำหรับ Dashboard / ประวัติ / ส่งออก</span><select id="sm-scope"></select></label><div class="sm-connection"><p id="sm-status" role="status" class="hint">กำลังตรวจการเชื่อมต่อ…</p><details id="sm-status-details" hidden><summary>รายละเอียดการเชื่อมต่อ</summary><p id="sm-status-error" class="hint"></p></details><button class="btn" id="sm-retry" type="button" hidden>โหลดข้อมูลอีกครั้ง</button></div></section><section id="sm-projects"><div class="view-title"><h2>เลือกโครงการก่อนเข้าตรวจ</h2></div><div id="sm-project-cards" class="sm-project-grid"></div></section><section id="sm-analysis" class="card" hidden></section><section id="form-view" aria-labelledby="form-heading">
+      <section class="card sm-scope"><label class="field"><span class="field-label">โครงการสำหรับ Dashboard / ประวัติ / ส่งออก</span><select id="sm-scope"></select></label><div class="sm-connection"><p id="sm-status" role="status" class="hint">กำลังตรวจการเชื่อมต่อ…</p><details id="sm-status-details" hidden><summary>รายละเอียดการเชื่อมต่อ</summary><p id="sm-status-error" class="hint"></p></details><button class="btn" id="sm-retry" type="button" hidden>โหลดข้อมูลอีกครั้ง</button></div></section><section id="sm-backups" class="card" aria-label="สำเนาอัตโนมัติในเครื่อง" hidden></section><section id="sm-projects"><div class="view-title"><h2>เลือกโครงการก่อนเข้าตรวจ</h2></div><div id="sm-project-cards" class="sm-project-grid"></div></section><section id="sm-analysis" class="card" hidden></section><section id="form-view" aria-labelledby="form-heading">
         <div class="view-title">
           <div><h2 id="form-heading" tabindex="-1">บันทึกการเข้าตรวจใหม่</h2><p>ข้อมูลหลักที่มี * ต้องครบก่อนยืนยันบันทึก · หมายเหตุไม่บังคับ · ฉบับร่างบันทึกไม่ครบได้</p></div>
           <span id="form-state" class="pill">รายการใหม่</span>
@@ -442,7 +444,7 @@ body.pma-modal-open{overflow:hidden}
           </section>
 
           <div class="actions">
-            <small id="save-state">บันทึกลงฐานข้อมูลส่วนกลางเมื่อกดบันทึก</small>
+            <div class="sm-save-messages"><small id="save-state">บันทึกลงฐานข้อมูลส่วนกลางเมื่อกดบันทึก</small><small id="sm-autosave-status" role="status" aria-live="polite"></small></div>
             <div class="action-buttons">
               <button id="reset-form" class="btn danger" type="button"><span data-icon="undo"></span> ล้างแบบฟอร์ม</button>
               <button id="cancel-edit" class="btn" type="button" hidden="">ยกเลิก</button>
@@ -3624,7 +3626,7 @@ function smConnection(){
 function smPopulateScope(){const old=smScope();$('sm-scope').replaceChildren(new Option('ทุกโครงการ',''),...smProjects().map(p=>new Option(p.name,p.id)));if([...$('sm-scope').options].some(o=>o.value===old))$('sm-scope').value=old;}
 function smRenderCards(){const host=$('sm-project-cards');host.replaceChildren();for(const project of smProjects()){const card=smNode('article',undefined,'card');card.append(smNode('h3',project.name),smNode('p',project.description||'แบบสอบถามโครงการ','hint'),smButton('เริ่มเข้าตรวจ',()=>{if(!canDiscard())return;pendingCreateId=null;SM.project=project.id;loadForm();smNavigate('form');},true));host.append(card);}}
 function smNavigate(view){
-  SM.view=view;
+  SM.view=view;if(SM.backupReady)smBackupRender();
   document.querySelector('.page > .hero').hidden=view==='dashboard';document.querySelector('.page > .stats').hidden=view==='dashboard';
   $('sm-scope').closest('label').hidden=view==='dashboard';$('sm-scope').closest('.card').classList.toggle('dashboard-scope',view==='dashboard');
   $('sm-projects').hidden=view!=='projects';$('sm-analysis').hidden=!['dashboard','problems','profile','assistant','builder'].includes(view);
@@ -3809,7 +3811,7 @@ form.addEventListener('change',event=>{
 const smOldPmas=allPmas;
 allPmas=function(record){return [...new Set([...smOldPmas(record),...(record.projectData?.pmas||[]),...(record.registerItems||[]).flatMap(i=>i.pmas||[]),...(record.projectData?.problems||[]).flatMap(p=>p.pmas||[]),...Object.values(record.registerAudit||{}).flatMap(a=>a?.status==='พบ'?a.pmas||[]:[])])];};
 const smOldDashboard=renderDashboard;
-renderDashboard=function(){smRefreshStoreDirectory();smOldDashboard();const complete=smRecords().filter(r=>!r.draft);$('stat-visits').textContent=complete.length;$('stat-stores').textContent=new Set(complete.map(r=>normalizeStoreId(r.storeId))).size;$('stat-pmas').textContent=new Set(complete.flatMap(allPmas)).size;if(SM.view==='dashboard')smDashboard();if(SM.view==='problems')smProblems();if(SM.view==='profile')smProfile();if(SM.pptReady)smPptButtonState();};
+renderDashboard=function(){smRefreshStoreDirectory();smOldDashboard();const complete=smRecords().filter(r=>!r.draft);$('stat-visits').textContent=complete.length;$('stat-stores').textContent=new Set(complete.map(r=>normalizeStoreId(r.storeId))).size;$('stat-pmas').textContent=new Set(complete.flatMap(allPmas)).size;if(SM.view==='dashboard')smDashboard();if(SM.view==='problems')smProblems(SM_TRACK_VIEW.pma);if(SM.view==='profile')smProfile();if(SM.pptReady)smPptButtonState();};
 const smOldHistory=renderHistory;
 renderHistory=function(){const all=records;try{records=smRecords(all);smOldHistory();}finally{records=all;}};
 function smProblemList(source=smRecords(),includeDrafts=false){
@@ -3854,15 +3856,44 @@ function smHeatmap(host,problems){
   const unspecified=problems.filter(p=>!p.pmas?.length).length;section.append(smNode('p','ปัญหาที่ยังไม่ระบุ PMA: '+unspecified+' รายการ','hint'));host.append(section);
 }
 function smCounts(host,rows,key,label){const counts=new Map();for(const r of rows){const v=r.projectData?.answers?.[key];for(const item of Array.isArray(v)?v:v?[v]:[])counts.set(item,(counts.get(item)||0)+1);}const details=smNode('details');details.append(smNode('summary',label));smTable(details,['คำตอบ','จำนวนการเข้าตรวจ'],[...counts]);host.append(details);}
+const SM_TRACK_VIEW={status:'ทุกสถานะ',pma:'',stores:new Set(),problems:new Set()};
 function smProblems(pma=''){
   SM.view='problems';$('sm-analysis').hidden=false;$('sm-projects').hidden=true;$('form-view').hidden=true;$('history-view').hidden=true;
-  const host=smPanel('ติดตามปัญหา'+(pma?' · PMA '+pma:''),'ติดตามปัญหาจากบันทึกจริง สถานะเริ่มต้น “รอดำเนินการ” จนกว่าจะบันทึกการติดตาม');
-  const filter=smNode('select');filter.setAttribute('aria-label','กรองสถานะปัญหา');filter.append(...['ทุกสถานะ','รอดำเนินการ','กำลังแก้ไข','แก้ไขแล้ว'].map(v=>new Option(v,v)));host.append(filter);const list=smNode('div');host.append(list);
-  const render=()=>{list.replaceChildren();const rows=smProblemList().filter(p=>(!pma||p.pmas?.includes(pma))&&(filter.value==='ทุกสถานะ'||(p.tracking?.status||'รอดำเนินการ')===filter.value));if(!rows.length)list.append(smNode('p','ไม่พบปัญหาตามเงื่อนไข','empty'));
-    for(const p of rows){const card=smNode('article',undefined,'card');card.append(smNode('h3',[p.record.storeId,p.record.storeName,smName(p.record)].join(' · ')),smNode('p',p.label),smNode('p',[p.pmas?.map(pmaLabel).join(', '),p.product,p.reason].filter(Boolean).join(' · '),'hint'));
-      const status=smNode('select');status.setAttribute('aria-label','สถานะปัญหา');status.append(...['รอดำเนินการ','กำลังแก้ไข','แก้ไขแล้ว'].map(v=>new Option(v,v)));status.value=p.tracking?.status||'รอดำเนินการ';const owner=smField('ผู้รับผิดชอบ'),due=smField('กำหนดติดตาม','date'),note=smField('บันทึกการติดตาม','textarea');owner.input.value=p.tracking?.owner||'';due.input.value=p.tracking?.due||'';note.input.value=p.tracking?.note||'';
-      const button=smButton('บันทึกการติดตาม',async()=>{button.disabled=true;const payload={kind:'tracking',problemKey:p.key,visitId:p.record.id,status:status.value,owner:owner.input.value.trim(),due:due.input.value,note:note.input.value.trim()};try{if(p.tracking)await smUpdateDocument(p.tracking,payload,false);else await smCreateDocument(crypto.randomUUID(),payload,false);await refresh();toast('บันทึกการติดตามแล้ว');}catch(e){notice(e.message);}finally{button.disabled=false;}});card.append(status,owner.label,due.label,note.label,button);list.append(card);}
-  };filter.addEventListener('change',render);render();
+  SM_TRACK_VIEW.pma=pma;if(SM.backupReady)smBackupRender();
+  const host=smPanel('ติดตามปัญหา'+(pma?' · PMA '+pma:''),'เลือกร้าน แล้วเปิดเฉพาะปัญหาที่ต้องการดูหรือบันทึกการติดตาม');
+  const toolbar=smNode('div',undefined,'sm-track-toolbar'),filterLabel=smNode('label',undefined,'field'),filter=smNode('select'),total=smNode('p',undefined,'hint');
+  filter.setAttribute('aria-label','กรองสถานะปัญหา');filter.append(...['ทุกสถานะ','รอดำเนินการ','กำลังแก้ไข','แก้ไขแล้ว'].map(v=>new Option(v,v)));filter.value=SM_TRACK_VIEW.status;filterLabel.append(smNode('span','สถานะการติดตาม','field-label'),filter);toolbar.append(filterLabel,total);host.append(toolbar);
+  const list=smNode('div',undefined,'sm-tracking-list');host.append(list);
+  const badge=value=>smNode('span',value,'sm-track-badge '+(value==='แก้ไขแล้ว'?'done':value==='กำลังแก้ไข'?'working':'pending'));
+  const render=()=>{
+    list.replaceChildren();const rows=smProblemList().filter(p=>(!pma||p.pmas?.includes(pma))&&(filter.value==='ทุกสถานะ'||(p.tracking?.status||'รอดำเนินการ')===filter.value));
+    total.textContent=rows.length+' ปัญหา · '+new Set(rows.map(p=>normalizeStoreId(p.record.storeId))).size+' ร้าน';
+    if(!rows.length){list.append(smNode('p','ไม่พบปัญหาตามเงื่อนไข','empty'));return;}
+    const stores=new Map();for(const p of rows){const key=normalizeStoreId(p.record.storeId)+'|'+smProjectId(p.record);if(!stores.has(key))stores.set(key,[]);stores.get(key).push(p);}
+    for(const [storeKey,problems] of stores){
+      const record=problems[0].record,card=smNode('details',undefined,'sm-tracking-store'),summary=smNode('summary'),title=smNode('div',undefined,'sm-track-store-title');card.dataset.storeKey=storeKey;card.open=SM_TRACK_VIEW.stores.has(storeKey);
+      title.append(smNode('strong',[record.storeId,record.storeName].filter(Boolean).join(' · ')),smNode('span',smName(record),'hint'));
+      summary.append(title,smNode('span',problems.length+' ปัญหา','sm-track-count'),smNode('span','›','sm-track-chevron'));card.append(summary);
+      const counts=new Map();for(const p of problems){const value=p.tracking?.status||'รอดำเนินการ';counts.set(value,(counts.get(value)||0)+1);}const overview=smNode('div',undefined,'sm-track-overview');for(const [value,count] of counts)overview.append(smNode('span',value+' '+count,'sm-track-badge '+(value==='แก้ไขแล้ว'?'done':value==='กำลังแก้ไข'?'working':'pending')));title.append(overview);
+      const items=smNode('div',undefined,'sm-track-items');card.append(items);
+      card.addEventListener('toggle',event=>{if(event.target===card){if(card.open)SM_TRACK_VIEW.stores.add(storeKey);else SM_TRACK_VIEW.stores.delete(storeKey);}});
+      for(const p of problems){
+        const issue=smNode('details',undefined,'sm-tracking-problem'),head=smNode('summary'),label=smNode('div',undefined,'sm-track-issue-title');issue.dataset.problemKey=p.key;issue.open=SM_TRACK_VIEW.problems.has(p.key);
+        label.append(smNode('strong',p.label),smNode('span','เข้าตรวจ '+visitDateLabel(p.record),'hint'));head.append(label,badge(p.tracking?.status||'รอดำเนินการ'),smNode('span','›','sm-track-chevron'));issue.append(head);items.append(issue);
+        let mounted=false;
+        const mount=()=>{
+          if(mounted)return;mounted=true;const body=smNode('div',undefined,'sm-track-body');
+          const detail=[p.pmas?.map(pmaLabel).join(', '),p.product,p.reason].filter(Boolean).join(' · ');if(detail)body.append(smNode('p',detail,'sm-track-reason'));
+          const grid=smNode('div',undefined,'sm-track-editor'),statusLabel=smNode('label',undefined,'field'),status=smNode('select');status.setAttribute('aria-label','สถานะปัญหา');status.append(...['รอดำเนินการ','กำลังแก้ไข','แก้ไขแล้ว'].map(v=>new Option(v,v)));status.value=p.tracking?.status||'รอดำเนินการ';statusLabel.append(smNode('span','สถานะ','field-label'),status);
+          const owner=smField('ผู้รับผิดชอบ'),due=smField('กำหนดติดตาม','date'),note=smField('บันทึกการติดตาม','textarea');owner.input.maxLength=180;owner.input.value=p.tracking?.owner||'';due.input.value=p.tracking?.due||'';note.input.value=p.tracking?.note||'';note.label.classList.add('sm-track-note');note.input.rows=3;
+          grid.append(statusLabel,owner.label,due.label,note.label);body.append(grid);
+          const button=smButton('บันทึกการติดตาม',async()=>{button.disabled=true;const payload={kind:'tracking',problemKey:p.key,visitId:p.record.id,status:status.value,owner:owner.input.value.trim(),due:due.input.value,note:note.input.value.trim()};try{if(p.tracking)await smUpdateDocument(p.tracking,payload,false);else await smCreateDocument(crypto.randomUUID(),payload,false);await refresh();toast('บันทึกการติดตามแล้ว');}catch(e){notice(e.message);}finally{button.disabled=false;}} ,true);body.append(button);issue.append(body);
+        };
+        issue.addEventListener('toggle',event=>{if(event.target===issue){if(issue.open){SM_TRACK_VIEW.problems.add(p.key);mount();}else SM_TRACK_VIEW.problems.delete(p.key);}});if(issue.open)mount();
+      }
+      list.append(card);
+    }
+  };filter.addEventListener('change',()=>{SM_TRACK_VIEW.status=filter.value;render();});render();
 }
 function smProfile(){
   const host=smPanel('ข้อมูลร้าน 360°','ประวัติร้านทุกโครงการ พร้อมปัญหาและสถานะติดตาม · ค้นหาจากข้อมูลที่โหลดสำเร็จ');const search=smField('ค้นหารหัสหรือชื่อสาขา','search');host.append(search.label);const list=smNode('div');host.append(list);
@@ -4145,6 +4176,107 @@ $('export-ppt').addEventListener('click',async()=>{
   }catch(error){notice('ส่งออก PowerPoint ไม่สำเร็จ: '+error.message);}finally{for(const [el,value] of disabled)if(el.isConnected)el.disabled=value;smPptExporting=false;button.textContent=label;smPptButtonState();}
 });
 SM.pptReady=true;smPptButtonState();
+
+// Browser-local recovery copies. These never write visits or drafts to Supabase.
+const SM_BACKUP_PREFIX='store-monitor.autosave.v1:';
+const SM_BACKUP={id:null,revision:null,project:null,loading:0,timer:null,saveToken:null,error:'',showAll:false};
+function smBackupKey(id){return SM_BACKUP_PREFIX+id;}
+function smBackupParse(raw){
+  if(!raw||raw.length>2500000)return null;
+  try{const v=JSON.parse(raw);return v?.version===1&&typeof v.id==='string'&&typeof v.revision==='string'&&typeof v.updatedAt==='string'&&v.payload&&typeof v.payload==='object'&&!Array.isArray(v.payload)&&typeof v.projectId==='string'?v:null;}catch{return null;}
+}
+function smBackupEntries(){
+  const result=[];
+  for(let i=0;i<localStorage.length;i++){const key=localStorage.key(i);if(key?.startsWith(SM_BACKUP_PREFIX)){const entry=smBackupParse(localStorage.getItem(key));if(entry&&key===smBackupKey(entry.id))result.push(entry);}}
+  return result.sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt));
+}
+function smBackupStatus(message,error=false){const status=$('sm-autosave-status');status.textContent=message;status.classList.toggle('error',error);}
+function smBackupFailure(){SM_BACKUP.error='ยังเก็บสำเนาในเครื่องไม่ได้ พื้นที่อาจเต็มหรือเบราว์เซอร์ปิดการเก็บข้อมูล กรุณาบันทึกฉบับร่างลงฐานข้อมูลก่อนปิดหรือรีเฟรช';smBackupStatus(SM_BACKUP.error,true);smBackupRender();}
+function smBackupTime(value){const date=new Date(value);return Number.isNaN(date.getTime())?'ไม่ทราบเวลา':date.toLocaleString('th-TH',{dateStyle:'short',timeStyle:'medium'});}
+function smBackupNow(){
+  clearTimeout(SM_BACKUP.timer);SM_BACKUP.timer=null;
+  if(SM_BACKUP.loading||readOnlyView||saving||!dirty||!SM_BACKUP.project)return null;
+  const selected=SM.project;
+  try{
+    // A navigation menu may hide the form before a new project is selected.
+    SM.project=SM_BACKUP.project;
+    const payload=readForm(),raw={};
+    for(const input of form.querySelectorAll('input[id],select[id],textarea[id]'))if(!['file','search','checkbox','radio','hidden'].includes(input.type)&&!input.matches(':disabled'))raw[input.id]=input.value;
+    let previous=SM_BACKUP.id?smBackupParse(localStorage.getItem(smBackupKey(SM_BACKUP.id))):null;
+    // Preserve another tab or branch as a separate copy instead of overwriting its work.
+    if(!SM_BACKUP.id||(previous&&(previous.revision!==SM_BACKUP.revision||(previous.payload.storeId&&previous.payload.storeId!==payload.storeId)))){SM_BACKUP.id=crypto.randomUUID();previous=null;}
+    const entry={version:1,id:SM_BACKUP.id,revision:crypto.randomUUID(),updatedAt:new Date().toISOString(),projectId:SM_BACKUP.project,payload,raw,editing:editing?{...editing}:null,pendingCreateId:pendingCreateId||null};
+    const text=JSON.stringify(entry);if(text.length>2500000)throw Error('Copy too large');
+    localStorage.setItem(smBackupKey(entry.id),text);if(localStorage.getItem(smBackupKey(entry.id))!==text)throw Error('Copy verification failed');SM_BACKUP.revision=entry.revision;SM_BACKUP.error='';
+    smBackupStatus('เก็บสำเนาในเครื่องแล้ว · '+smBackupTime(entry.updatedAt)+' · ยังไม่ส่งฐานข้อมูล');smBackupRender();return entry;
+  }catch{smBackupFailure();return null;}finally{SM.project=selected;}
+}
+function smBackupQueue(){
+  if(SM_BACKUP.loading||readOnlyView||saving||!dirty||!SM_BACKUP.project)return;
+  clearTimeout(SM_BACKUP.timer);smBackupStatus('กำลังเก็บสำเนาอัตโนมัติในเครื่อง…');SM_BACKUP.timer=setTimeout(smBackupNow,250);
+}
+function smBackupRender(){
+  const host=$('sm-backups');host.replaceChildren();if(!['projects','form'].includes(SM.view)){host.hidden=true;return;}let entries;
+  try{entries=smBackupEntries();}catch{host.hidden=false;host.append(smNode('p',SM_BACKUP.error||'เบราว์เซอร์ไม่อนุญาตให้เก็บสำเนาอัตโนมัติ กรุณาบันทึกฉบับร่างก่อนปิดหน้าเว็บ','notice'));return;}
+  host.hidden=!entries.length&&!SM_BACKUP.error;if(host.hidden)return;
+  host.append(smNode('h3','สำเนาอัตโนมัติในเครื่อง'+(entries.length?' · '+entries.length+' รายการ':'')),smNode('p','กู้คืนได้ด้วยเบราว์เซอร์และที่อยู่เว็บเดิม สำเนานี้ยังไม่ใช่ข้อมูลที่บันทึกลงฐานข้อมูล','hint'));
+  if(SM_BACKUP.error)host.append(smNode('p',SM_BACKUP.error,'notice'));
+  for(const entry of entries.slice(0,SM_BACKUP.showAll?entries.length:3)){
+    const row=smNode('article',undefined,'sm-backup-row'),text=smNode('div');
+    text.append(smNode('strong',(entry.payload.projectName||smProject(entry.projectId)?.name||entry.projectId)+' · '+(entry.payload.storeId?'ร้าน '+entry.payload.storeId:'ยังไม่ระบุรหัสร้าน')),smNode('p','เก็บล่าสุด '+smBackupTime(entry.updatedAt),'hint'));
+    const actions=smNode('div',undefined,'sm-backup-actions');actions.append(smButton('กู้คืนข้อมูล',()=>smBackupRestore(entry.id),true),smButton('ลบสำเนา',()=>{
+      if(!window.confirm('ลบเฉพาะสำเนาในเครื่องของรายการนี้หรือไม่? ข้อมูลที่บันทึกในฐานข้อมูลจะยังอยู่'))return;
+      try{const current=smBackupParse(localStorage.getItem(smBackupKey(entry.id)));if(current?.revision!==entry.revision){notice('สำเนานี้เปลี่ยนแปลงจากอีกแท็บแล้ว กรุณาตรวจรายการล่าสุดก่อนลบ');smBackupRender();return;}localStorage.removeItem(smBackupKey(entry.id));if(SM_BACKUP.id===entry.id){SM_BACKUP.id=null;SM_BACKUP.revision=null;}smBackupRender();}catch{smBackupFailure();}
+    }));row.append(text,actions);host.append(row);
+  }
+  if(entries.length>3)host.append(smButton(SM_BACKUP.showAll?'แสดงเฉพาะ 3 รายการล่าสุด':'ดูสำเนาทั้งหมด',()=>{SM_BACKUP.showAll=!SM_BACKUP.showAll;smBackupRender();}));
+}
+function smBackupRestore(id){
+  let entry;try{entry=smBackupParse(localStorage.getItem(smBackupKey(id)));}catch{smBackupFailure();return false;}
+  if(!entry){notice('ไม่พบสำเนานี้ หรือสำเนาอ่านไม่ได้ ข้อมูลที่กำลังกรอกยังอยู่');smBackupRender();return false;}
+  if(dirty&&!readOnlyView){
+    if(!window.confirm('กู้คืนสำเนานี้แทนแบบฟอร์มที่กำลังกรอกหรือไม่? ระบบจะเก็บข้อมูลปัจจุบันเป็นอีกสำเนาก่อน'))return false;
+    if(SM_BACKUP.project&&!smBackupNow()){notice('ยังเก็บข้อมูลปัจจุบันเป็นสำเนาไม่ได้ จึงยังไม่แทนที่แบบฟอร์ม');return false;}
+  }
+  SM_BACKUP.loading++;
+  try{
+    const record={...entry.payload,projectId:entry.projectId};
+    if(entry.editing)Object.assign(record,{id:entry.editing.id,revision:entry.editing.revision,draft:entry.editing.draft});
+    SM.project=entry.projectId;loadForm(record,false);editing=entry.editing?{...entry.editing}:null;pendingCreateId=entry.pendingCreateId||null;
+    for(const [key,value] of Object.entries(entry.raw||{})){const input=$(key);if(typeof value==='string'&&input&&form.contains(input)&&['INPUT','SELECT','TEXTAREA'].includes(input.tagName)&&!['file','search','checkbox','radio','hidden'].includes(input.type))input.value=value;}
+    updateConditionalFields();smUpdateConditions(false);renderSummary();
+    SM_BACKUP.id=entry.id;SM_BACKUP.revision=entry.revision;SM_BACKUP.project=entry.projectId;dirty=true;
+    if(!editing){$('form-heading').textContent='บันทึกการเข้าตรวจใหม่';$('form-state').textContent='กู้คืนจากสำเนาในเครื่อง';$('cancel-edit').hidden=true;}
+    $('save-state').textContent='กู้คืนข้อมูลแล้ว กรุณาตรวจทานและกดบันทึก';smNavigate('form');smBackupStatus('กู้คืนสำเนาที่เก็บเมื่อ '+smBackupTime(entry.updatedAt)+' แล้ว · ยังไม่ส่งฐานข้อมูล');smBackupRender();return true;
+  }catch{notice('กู้คืนสำเนาไม่สำเร็จ สำเนาเดิมยังอยู่ในเครื่อง');return false;}finally{SM_BACKUP.loading--;}
+}
+const smChangedBeforeBackup=changed;
+changed=function(){smChangedBeforeBackup();smBackupQueue();};
+const smLoadBeforeBackup=loadForm;
+loadForm=function(record=null,readOnly=false){
+  if(!SM_BACKUP.loading)smBackupNow();SM_BACKUP.loading++;clearTimeout(SM_BACKUP.timer);
+  try{return smLoadBeforeBackup(record,readOnly);}finally{SM_BACKUP.loading--;SM_BACKUP.id=null;SM_BACKUP.revision=null;SM_BACKUP.project=readOnly?null:SM.project;smBackupStatus(readOnly?'':SM.project?'สำเนาอัตโนมัติในเครื่องจะเริ่มเมื่อมีการแก้ไข':'');}
+};
+function smBackupCanonical(value){return JSON.stringify(value,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);}
+for(const method of ['create','update']){
+  const original=MonitorCloud.prototype[method];
+  MonitorCloud.prototype[method]=async function(...args){const result=await original.apply(this,args);const token=SM_BACKUP.saveToken;if(token&&smBackupCanonical(args[1])===token.payload)token.saved=true;return result;};
+}
+const smSaveBeforeBackup=save;
+save=async function(draft){
+  if(saving||readOnlyView)return smSaveBeforeBackup(draft);
+  const entry=smBackupNow(),token={id:entry?.id,revision:entry?.revision,payload:smBackupCanonical(readForm()),saved:false};SM_BACKUP.saveToken=token;
+  try{return await smSaveBeforeBackup(draft);}finally{
+    SM_BACKUP.saveToken=null;
+    if(token.saved&&token.id){try{const stored=smBackupParse(localStorage.getItem(smBackupKey(token.id)));if(stored?.revision===token.revision)localStorage.removeItem(smBackupKey(token.id));if(SM_BACKUP.id===token.id){SM_BACKUP.id=null;SM_BACKUP.revision=null;}smBackupStatus('บันทึกลงฐานข้อมูลสำเร็จแล้ว');}catch{smBackupFailure();}}
+    else if(dirty)smBackupNow();smBackupRender();
+  }
+};
+window.addEventListener('beforeunload',smBackupNow);
+window.addEventListener('pagehide',smBackupNow);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)smBackupNow();});
+window.addEventListener('storage',event=>{if(event.key?.startsWith(SM_BACKUP_PREFIX)||event.key===null)smBackupRender();});
+SM.backupReady=true;smBackupRender();
 
 void initialize();
 </script></body></html>
